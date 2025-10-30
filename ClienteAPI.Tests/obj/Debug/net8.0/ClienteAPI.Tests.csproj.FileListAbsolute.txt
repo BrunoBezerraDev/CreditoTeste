@@ -1,0 +1,6 @@
+C:\Users\actdigital\Documents\Teste\BancoMicroservices\AnaliseCretido\ClienteAPI.Tests\bin\Debug\net8.0\CoverletSourceRootsMapping_ClienteAPI.Tests
+C:\Users\actdigital\Documents\Teste\BancoMicroservices\AnaliseCretido\ClienteAPI.Tests\obj\Debug\net8.0\ClienteAPI.Tests.csproj.AssemblyReference.cache
+C:\Users\actdigital\Documents\Teste\BancoMicroservices\AnaliseCretido\ClienteAPI.Tests\obj\Debug\net8.0\ClienteAPI.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\actdigital\Documents\Teste\BancoMicroservices\AnaliseCretido\ClienteAPI.Tests\obj\Debug\net8.0\ClienteAPI.Tests.AssemblyInfoInputs.cache
+C:\Users\actdigital\Documents\Teste\BancoMicroservices\AnaliseCretido\ClienteAPI.Tests\obj\Debug\net8.0\ClienteAPI.Tests.AssemblyInfo.cs
+C:\Users\actdigital\Documents\Teste\BancoMicroservices\AnaliseCretido\ClienteAPI.Tests\obj\Debug\net8.0\ClienteAPI.Tests.csproj.CoreCompileInputs.cache

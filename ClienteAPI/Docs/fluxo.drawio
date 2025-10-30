@@ -1,0 +1,43 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36" version="28.2.8">
+  <diagram name="Fluxo Microsserviços" id="RPeQxssSn7RU3wR5TZ4n">
+    <mxGraphModel dx="786" dy="417" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="_-ZaU8BHLuvJ21-3kzPX-1" value="ClienteAPI&#xa;POST /Cadastrar" style="rounded=1;fillColor=#f9f;strokeColor=#333;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="70" y="100" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="_-ZaU8BHLuvJ21-3kzPX-2" value="RabbitMQ&#xa;Fila: clientes" style="rounded=1;fillColor=#ff9;strokeColor=#333;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="350" y="100" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="_-ZaU8BHLuvJ21-3kzPX-3" value="PropostaCreditoMS&#xa;IConsumer&lt;ClienteDTO&gt;" style="rounded=1;fillColor=#9ff;strokeColor=#333;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="600" y="100" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="_-ZaU8BHLuvJ21-3kzPX-4" value="RabbitMQ&#xa;Fila: propostas" style="rounded=1;fillColor=#ff9;strokeColor=#333;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="850" y="100" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="_-ZaU8BHLuvJ21-3kzPX-5" value="CartaoCreditoMS&#xa;IConsumer&lt;PropostaDTO&gt;" style="rounded=1;fillColor=#9f9;strokeColor=#333;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="100" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="_-ZaU8BHLuvJ21-3kzPX-6" value="Cartões de crédito emitidos" style="rounded=1;fillColor=#f99;strokeColor=#333;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="1350" y="100" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="_-ZaU8BHLuvJ21-3kzPX-7" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#000;endArrow=block;" edge="1" parent="1" source="_-ZaU8BHLuvJ21-3kzPX-1" target="_-ZaU8BHLuvJ21-3kzPX-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_-ZaU8BHLuvJ21-3kzPX-8" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#000;endArrow=block;" edge="1" parent="1" source="_-ZaU8BHLuvJ21-3kzPX-2" target="_-ZaU8BHLuvJ21-3kzPX-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_-ZaU8BHLuvJ21-3kzPX-9" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#000;endArrow=block;" edge="1" parent="1" source="_-ZaU8BHLuvJ21-3kzPX-3" target="_-ZaU8BHLuvJ21-3kzPX-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_-ZaU8BHLuvJ21-3kzPX-10" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#000;endArrow=block;" edge="1" parent="1" source="_-ZaU8BHLuvJ21-3kzPX-4" target="_-ZaU8BHLuvJ21-3kzPX-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_-ZaU8BHLuvJ21-3kzPX-11" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#000;endArrow=block;" edge="1" parent="1" source="_-ZaU8BHLuvJ21-3kzPX-5" target="_-ZaU8BHLuvJ21-3kzPX-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,14 @@
+# Diretórios de build e cache
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Configurações locais
+launchSettings.json
+*.vscode/
+
+# Arquivos temporários
+*.log
+*.tmp

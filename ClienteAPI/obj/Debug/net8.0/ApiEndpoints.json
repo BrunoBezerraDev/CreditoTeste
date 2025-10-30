@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "Cliente.API.Controllers.ClienteController",
+    "Method": "ObterTodos",
+    "RelativePath": "api/Cliente/BuscarTodos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Cliente.API.Controllers.ClienteController",
+    "Method": "Cadastrar",
+    "RelativePath": "api/Cliente/Cadastrar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cliente",
+        "Type": "Model.ClienteDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
